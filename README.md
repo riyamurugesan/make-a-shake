@@ -6,7 +6,7 @@ In my game, the player must try to catch ingredients based on the current milksh
 
 I used the controller to grab the blender, but the player's hand should work, as well. For now, the current milkshake order does not change, but I will update that functionality in the future!
 
-[Screen recording of my game](https://youtu.be/wLaA1w_vahY)
+[Screen recording of my game](https://youtu.be/8Pk-xkizXcc)
 
 (I'm sorry! I was looking up to see which ingredients were falling, so the recording is quite chaotic. I catch 2 correct ingredients and then 2 incorrect ones.)
 
