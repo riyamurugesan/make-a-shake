@@ -8,7 +8,7 @@ I used the controller to grab the blender, but the player's hand should work, as
 
 [Screen recording of my game](https://youtu.be/8Pk-xkizXcc)
 
-(I'm sorry! I was looking up to see which ingredients were falling, so the recording is quite chaotic. I catch 2 correct ingredients and then 2 incorrect ones.)
+(I was looking up to see which ingredients were falling, so the recording is quite chaotic. I catch 2 correct ingredients and then 2 incorrect ones.)
 
 Assets are from SketchFab:
 - [Blender](https://sketchfab.com/3d-models/blender-f731dbfce6ea486095a39a0750e656ec)
