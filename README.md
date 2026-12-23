@@ -1,14 +1,19 @@
-# COMP 590 Assignment 4 | Make a Shake 
+# Make a Shake 
 
-## Riya Murugesan
+<img width="1193" height="663" alt="Project_Demo" src="https://github.com/user-attachments/assets/27581b43-d0c4-4e0e-a52b-6d6ec78c6240" />
 
-In my game, the player must try to catch ingredients based on the current milkshake order. Correct ingredients increase the score by 100, and incorrect ingredients decrease the score by 100. 
 
-I used the controller to grab the blender, but the player's hand should work, as well. For now, the current milkshake order does not change, but I will update that functionality in the future!
+A 3D VR game built in Unity for UNC Chapel Hill's COMP 590 (VR and Game Development) in which the player must try to catch randomly falling ingredients based on the current milkshake order. The game was built and tested on the Meta Quest 3. Correct ingredients increase the score by 100, and incorrect ingredients decrease the score by 100. 
 
-[Screen recording of my game](https://youtu.be/8Pk-xkizXcc)
+The Quest controllers and player's hands can be used to grab the blender.
 
-(I was looking up to see which ingredients were falling, so the recording is quite chaotic. I catch 2 correct ingredients and then 2 incorrect ones.)
+### What It Demonstrates
+
+• **VR Interaction:** Integrates the Meta XR SDK to support Quest controllers and hand-tracking for grabbing and moving the blender.
+
+• **Physics-Based Collision and Trigger Detection:** Utilizes Unity's Rigidbody physics and colliders to register caught ingredients, check if they are part of the current milkshake order, and correspondingly update the score.
+
+[Recording of my game](https://youtu.be/8Pk-xkizXcc)
 
 Assets are from SketchFab:
 - [Blender](https://sketchfab.com/3d-models/blender-f731dbfce6ea486095a39a0750e656ec)
